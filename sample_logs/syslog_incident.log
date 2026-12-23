@@ -1,0 +1,8 @@
+Dec 23 09:00:01 web-prod-01 CRON[1001]: (root) CMD (/usr/local/bin/healthcheck.sh)
+Dec 23 10:15:11 web-prod-01 systemd[1]: Started Daily apt download activities.
+Dec 23 10:19:40 web-prod-01 kernel: [14231.112004] [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=203.0.113.88 DST=10.0.14.10 LEN=60 TOS=0x00 PREC=0x00 TTL=52 ID=41231 PROTO=TCP SPT=51902 DPT=2222
+Dec 23 10:23:46 web-prod-01 systemd[1]: Started Session 48 of user svc_backup.
+Dec 23 10:25:40 web-prod-01 CRON[2201]: (deploy) CMD (/tmp/.cache/sync.sh)
+Dec 23 10:26:10 web-prod-01 systemd[1]: Reloaded OpenBSD Secure Shell server.
+Dec 23 10:27:00 web-prod-01 kernel: [14670.445120] audit: type=1101 msg=audit(1703327220.123:412): service restart triggered
+UNPARSABLE SYSLOG LINE WITHOUT HEADER
